@@ -1,2 +1,2 @@
-Training 1.1
+Training 1.2
 Export a backup in the existing app before updating. Upload index.html, sw.js, version.json, manifest.json and icon.png to the root of the SAME GitHub repository. Commit, wait for Pages deployment, then reopen online. Existing local storage key is unchanged. New users start with empty routines and no personal reference weights. No accounts or cloud sync. Restore backup if needed. Check for updates in Settings. N/A is not performance data. Historical dates are recorded on finishing. No rest timer.
