@@ -1,4 +1,2 @@
-TRAINING 1.0
-Extract ZIP. Upload index.html, manifest.json, sw.js and icon.png to the root of a public GitHub repository. Settings > Pages > Deploy from a branch > main > /(root) > Save. Open the published HTTPS URL in Safari, Share > Add to Home Screen > Open as Web App (if shown) > Add. Open online once before using offline. 
-Updates: export a backup, replace files in the same repository, keep the same URL, and reopen online. Do not clear website data. 
-Reference values are based on the bottom visible spreadsheet blocks, not a complete dated import. Public hosting exposes these embedded reference values. For a blank start, remove the reference values from source before publishing. Local logs are not uploaded. 
+Training 1.1
+Export a backup in the existing app before updating. Upload index.html, sw.js, version.json, manifest.json and icon.png to the root of the SAME GitHub repository. Commit, wait for Pages deployment, then reopen online. Existing local storage key is unchanged. New users start with empty routines and no personal reference weights. No accounts or cloud sync. Restore backup if needed. Check for updates in Settings. N/A is not performance data. Historical dates are recorded on finishing. No rest timer.
