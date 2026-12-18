@@ -1,4 +1,4 @@
-const CACHE='training-v16';
+const CACHE='training-v17';
 const CORE=['./','./index.html','./version.json'];
 self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);await Promise.allSettled(['./manifest.json','./icon.png'].map(x=>c.add(x)));await self.skipWaiting()})())});
 self.addEventListener('activate',e=>{e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith('training-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})())});
