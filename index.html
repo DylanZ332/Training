@@ -300,9 +300,8 @@ main#app{padding:calc(env(safe-area-inset-top,0px) + 9px) 16px calc(73px + env(s
 #app .app-header.v20-header{margin-bottom:10px;min-height:42px}.top-icon{min-width:42px;width:42px;min-height:42px;padding:9px}.top-icon svg{width:25px;height:25px}.coach-help21{font-weight:750;font-size:20px;position:relative}.coach-help21:before{content:'';position:absolute;inset:9px;border:1.8px solid currentColor;border-radius:50%}
 nav{bottom:0;inset-inline:0;padding:4px 5px calc(5px + env(safe-area-inset-bottom,0px));z-index:23;box-shadow:0 -2px 10px #00000006}nav button{flex:1;width:auto;max-width:145px;min-height:54px;padding:6px 2px 4px}nav button.sel{color:var(--green)}nav b svg{stroke-width:1.8;height:24px;width:24px}
 .tour-guide{margin:0 0 8px;padding:5px 0 7px}.tour-guide .bc-dialogue{gap:11px;margin:3px 0;align-items:center}.tour-guide .bc-sprite{width:72px;height:92px;flex-basis:72px;max-width:72px}.bc-bubble{padding:9px 10px 6px;min-height:0}.bc-line-wrap{min-height:0}.bc-caret{font:600 9px system-ui,sans-serif;line-height:1.25;color:var(--muted);padding-top:5px}.bc-sprite{cursor:pointer;touch-action:manipulation}.bc-sprite:focus-visible{outline:2px solid var(--green);border-radius:8px}.tour-actions{gap:3px;font-size:12px;justify-content:space-between}.tour-actions button,.tour-prev{min-height:32px;padding:4px 8px}.coach-instruction21{font-size:11px;color:var(--muted);font-weight:550}.tour-guide .tour-progress{margin:0 0 3px}.tour-choice .tour-next,.tour-next{background:#2C7850;color:white;box-shadow:none}
-.tour-highlight21{position:relative;isolation:isolate;overflow:visible!important}.tour-glow21{background:#267A50!important;color:#fff!important;border-radius:12px;box-shadow:0 0 0 4px #7FCB9566,0 0 16px #429C6388!important;animation:tourPulse21 1.35s ease-in-out infinite}.tour-arrow21:after{content:'▼';position:absolute;top:-20px;left:50%;transform:translateX(-50%);font-size:18px;color:#338A56;z-index:10;text-shadow:0 1px 2px #ffffff70;animation:tourArrow21 .8s ease-in-out infinite;pointer-events:none}.tour-highlight{outline:0!important;box-shadow:none!important}.routine-major-action,.setup-start{box-shadow:none!important;background:#287B50!important;color:#fff!important}.tour-spotlight{box-shadow:none!important}
-@keyframes tourPulse21{50%{box-shadow:0 0 0 7px #6DCE9755,0 0 19px #459A6577}}@keyframes tourArrow21{50%{transform:translate(-50%,5px)}}@media(prefers-reduced-motion:reduce){.tour-glow21,.tour-arrow21:after{animation:none}}
-#app[data-page="workout-session"]{display:flex;flex-direction:column}#app[data-page="workout-session"] #exerciseList{flex:1;min-height:0}.session-footer21{margin-top:auto;padding:9px 0 0;display:grid;gap:7px;border-top:1px solid var(--line)}.session-tools21{display:grid;grid-template-columns:1fr 1fr;gap:8px}.session-tools21 .rest-arcade-link{margin:0}.session-footer21>.plain{min-height:34px;padding:4px}.exercise.completed{opacity:1!important}.exercise.skipped21{opacity:.55}.exercise .head{gap:5px;padding:8px 12px}.exercise .head-main{flex:1;min-width:0;text-align:left}.exercise .head-main strong{overflow-wrap:anywhere}.exercise .head-toggle{min-width:30px}.prior21{display:block;margin-top:4px}.exercise-menu21,.drag-grip21{min-width:28px;width:28px;padding:2px;color:var(--muted);font-weight:700}.drag-grip21{cursor:grab;touch-action:none;letter-spacing:-4px;padding-right:7px}.exercise-menu21{letter-spacing:1px}.tile-left,.tile-swipe-shell.armed[data-direction=right] .tile-left{background:#357B51}.tile-front{will-change:transform}.exercise-content{border-top:1px solid var(--line);padding-top:8px}.actions21{display:grid;grid-template-columns:1fr 2.15fr;gap:7px;padding-top:8px}.actions21 span button{width:100%;min-height:46px}.actions21 .complete-action{margin:0;padding:0}.actions21 .primary{background:#287A4E;color:white}.exercise .step{gap:4px;justify-content:center}.exercise .step button{min-width:38px;min-height:40px}.exercise .step .num{min-width:39px}.exercise .set{grid-template-columns:42px 1fr 1.7fr;padding:4px 0}.exercise .complete-action button{white-space:nowrap;font-size:13px}.drag-ghost{overflow:hidden;contain:layout paint;transition:none!important}.drag-source{opacity:.28!important}
+.tour-highlight{outline:0!important;box-shadow:none!important}.routine-major-action,.setup-start{box-shadow:none!important;background:#287B50!important;color:#fff!important}.tour-spotlight{box-shadow:none!important}
+#app[data-page="workout-session"]{display:flex;flex-direction:column}#app[data-page="workout-session"] #exerciseList{flex:1;min-height:0}.session-footer21{margin-top:auto;padding:9px 0 0;display:grid;gap:7px;border-top:1px solid var(--line)}.session-tools21{display:grid;grid-template-columns:1fr 1fr;gap:8px}.session-tools21 .rest-arcade-link{margin:0}.session-footer21>.plain{min-height:34px;padding:4px}.exercise.completed{opacity:1!important}.exercise.skipped21{opacity:.55}.exercise .head{gap:5px;padding:8px 12px}.exercise .head-main{flex:1;min-width:0;text-align:left}.exercise .head-main strong{overflow-wrap:anywhere}.exercise .head-toggle{min-width:30px}.prior21{display:block;margin-top:4px}.exercise-menu21,.drag-grip21{min-width:28px;width:28px;padding:2px;color:var(--muted);font-weight:700}.drag-grip21{cursor:grab;touch-action:none;letter-spacing:-4px;padding-right:7px}.exercise-menu21{letter-spacing:1px}.tile-left,.tile-swipe-shell.armed[data-direction=right] .tile-left{background:#357B51}.tile-swipe-shell.tracking .tile-front,.tile-swipe-shell.engaged .tile-front{will-change:transform}.exercise-content{border-top:1px solid var(--line);padding-top:8px}.actions21{display:grid;grid-template-columns:1fr 2.15fr;gap:7px;padding-top:8px}.actions21 span button{width:100%;min-height:46px}.actions21 .complete-action{margin:0;padding:0}.actions21 .primary{background:#287A4E;color:white}.exercise .step{gap:4px;justify-content:center}.exercise .step button{min-width:38px;min-height:40px}.exercise .step .num{min-width:39px}.exercise .set{grid-template-columns:42px 1fr 1.7fr;padding:4px 0}.exercise .complete-action button{white-space:nowrap;font-size:13px}.drag-ghost{overflow:hidden;contain:layout paint;transition:none!important}.drag-source{opacity:.28!important}
 #bcCoachPopup{background:#F9EAC8;box-shadow:0 5px 24px #0005;border:2px solid #A17A3B;color:#332820}#bcCoachPopup .bc-bubble,#bcCoachPopup .bc-bubble:before{background:#FFF8E7;color:#332820;border-color:#332820}#bcCoachPopup .bc-name-row strong{color:#80551D}#bcCoachPopup .bc-caret{color:#62553D}.bonk21 canvas{animation:bonk21 .36s ease-in-out}.coach-nudge21 canvas{animation:bonk21 .35s ease-in-out}@keyframes bonk21{20%{transform:scale(.91) rotate(-6deg)}55%{transform:scale(1.07) rotate(4deg)}100%{transform:scale(.98)}}
 #app[data-page="settings"] .setting-group{margin:0 0 13px}.setting-group summary,.setting-caption21{font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:720;color:var(--muted)}.setting-group .setting-content.card,.settings-extra{padding:4px 12px!important;border:1px solid var(--line);border-radius:13px;box-shadow:none}.palette-list{gap:0}.palette-option{border:0;border-bottom:1px solid var(--line);border-radius:0;min-height:48px}.palette-option[aria-pressed=true]{box-shadow:none;background:color-mix(in srgb,var(--green) 8%,var(--card))}.setting-caption21{padding:12px 0 2px}.settings-extra .profile-field{margin:8px 0}.ask-item21{border-top:1px solid var(--line);padding:10px 0}.ask-item21 summary{font-weight:600;cursor:pointer;min-height:38px}.ask-item21 p{font-size:14px;margin:3px 0 8px;line-height:1.4}
 .celebrate20 i{animation-duration:3.9s!important;width:9px;height:10px;border-radius:0}
@@ -310,7 +309,7 @@ nav{bottom:0;inset-inline:0;padding:4px 5px calc(5px + env(safe-area-inset-botto
 @media(max-width:390px){main#app{padding-inline:11px}.exercise .step button{min-width:32px}.exercise .step .num{min-width:32px}.exercise .head{gap:2px}.tour-guide .bc-sprite{width:65px;height:83px;flex-basis:65px;max-width:65px}.gym-wrap{gap:7px}}
 
 
-/* 2.1.1: corrective patch; preserve original workout controls and readable tour targets. */
+/* 2.1.3: corrective patch; preserve original workout controls and readable tour targets. */
 .exercise .head{gap:6px;min-height:61px;padding:9px 12px;align-items:flex-start;cursor:pointer}
 .exercise .head-main{min-width:0;padding:4px 0;min-height:44px;flex:1}
 .exercise-title22{display:flex!important;align-items:baseline;flex-wrap:wrap;gap:5px 7px}
@@ -322,15 +321,6 @@ nav{bottom:0;inset-inline:0;padding:4px 5px calc(5px + env(safe-area-inset-botto
 .tile-left button{color:white}
 .tile-swipe-shell.armed[data-direction=right] .tile-left{background:#23643F}
 .exercise-content{padding-bottom:10px}
-.tour-highlight21{isolation:auto;overflow:visible!important}
-.tour-outline22{outline:2px solid #439B65!important;outline-offset:-2px!important;border-radius:8px;box-shadow:0 0 0 3px #85C99A40!important}
-.tour-outline22.head{background:var(--card)}
-.tour-outline22 .head-main{color:var(--ink)}
-.tour-outline22.set.swipe{background:var(--card)}
-.tour-arrow22:after{content:'›';position:absolute;left:-9px;top:50%;transform:translateY(-50%);color:#338A56;font-size:20px;font-weight:800;pointer-events:none;z-index:2}
-.tour-glow21 .edit-symbol{color:#fff}
-.tour-home-target .routine-open-action{background:var(--card);color:var(--ink)}
-.tour-home-target .routine-open-action.tour-glow21{background:#267A50!important;color:white!important}
 #app:has(.tour-guide[data-tour="home"]) .routine-card:not(.tour-home-target){border-color:transparent}
 #app:has(.tour-guide[data-tour="home"]) .routine-card:not(.tour-home-target) .routine-open-action{background:transparent!important;color:var(--muted)!important;box-shadow:none!important}
 #app[data-page="workout-session"]:has(.tour-guide) .preview-mode-ribbon{padding:6px 10px;min-height:32px;margin:0 0 5px}
@@ -349,6 +339,81 @@ nav{bottom:0;inset-inline:0;padding:4px 5px calc(5px + env(safe-area-inset-botto
 #app[data-page="workout-session"] .tour-guide .tour-progress{margin:0 0 3px}
 #app[data-page="workout-session"] .tour-guide .bc-caret{font-size:9px}
 @media(max-width:390px){.exercise .head{padding-inline:9px}}
+
+
+/* 2.1.3: stable, non-invasive coaching and bottom-aligned setup actions. */
+.tour-highlight23{outline:2px solid var(--green)!important;outline-offset:2px!important}
+.tour-highlight23:active,.routine-open:active,.setup-title:active,.slot-pick:active,.setup-add:active,.setup-start:active,.profile-list button:active,.exercise .exercise-menu21:active{transform:none!important}
+#app[data-page="onboard"]{display:flex;flex-direction:column;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+.profile-onboard{display:flex;flex-direction:column;flex:1;width:100%;margin:0 auto;padding:12px 0 0}
+.profile-onboard .profile-actions{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin-top:auto;padding-top:14px}
+.profile-onboard .profile-actions .primary{width:100%;flex:none;min-height:48px}
+.profile-secondary23{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.profile-secondary23 button{min-height:42px}
+.profile-secondary23 button:only-child{margin-right:auto}
+#app[data-page="workout-setup"]{display:flex;flex-direction:column}
+#app[data-page="workout-setup"] .subpage-back{align-self:flex-start}
+.setup-footer23{margin-top:auto;padding-top:6px}
+.setup-footer23 .setup-start{width:100%;margin-bottom:0}
+#app[data-page="workout-setup"]:has(.tour-guide) .setup-start{background:var(--accent)!important;color:var(--bg)!important}
+#app[data-page="workout-setup"] .setup-start:disabled{background:var(--line)!important;color:var(--muted)!important;opacity:1}
+#app[data-page="workout-setup"]:has(.tour-guide) .setup-add{background:var(--line);color:var(--ink)}
+/* Profile choice borders retain their width in both states. */
+.profile-list button{border:2px solid var(--line)}
+.profile-list button.selected{border-color:var(--flag)}
+
+
+/* 2.1.3: uniform settings categories and breathing room in Workout Split. */
+.settings-list24{display:flex;flex-direction:column;gap:9px;margin:18px 0 16px}
+#app[data-page="settings"] .settings-group24{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:0;margin:0}
+#app[data-page="settings"] .settings-group24 summary{min-height:54px;margin:0;padding:12px 14px;font-size:calc(16px * var(--fontScale,1));font-weight:600;color:var(--ink);line-height:1.3;text-transform:none;letter-spacing:0;gap:12px}
+.settings-group24 summary::after{flex:none;font-size:18px;line-height:1;font-weight:400}
+.settings-group24[open] summary{border-bottom:1px solid var(--line)}
+.settings-content24{padding:0 14px 8px;min-width:0}
+.settings-content24>.menu-row,.settings-content24>.setting-check,.settings-content24>.bc-coach-row,.settings-content24>.setting-select24{min-height:50px;margin:0;padding:11px 0;font-size:calc(15px * var(--fontScale,1));border-bottom:1px solid var(--line);gap:10px}
+.settings-content24>.menu-row:last-child,.settings-content24>.setting-check:last-child,.settings-content24>.bc-coach-row:last-child,.settings-content24>.setting-select24:last-child{border-bottom:0;padding-bottom:4px}
+.setting-select24{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.setting-select24 span{flex:1;min-width:105px;font-weight:500}
+.setting-select24 select{font-size:calc(14px * var(--fontScale,1));max-width:60%;min-height:42px;flex:0 1 auto;background:var(--bg)}
+.settings-content24>.bc-coach-row span{min-width:0;line-height:1.3}
+.settings-content24 .appearance-label{padding-top:14px;margin:0 0 7px}
+.settings-content24 .appearance-label:first-child{padding-top:11px}
+.settings-content24 .palette-list{margin-bottom:8px}
+.settings-content24 .seg{margin-bottom:10px}
+.settings-content24 .seg button{min-width:0;flex:1;padding-inline:5px}
+.setting-note24{display:block;margin:9px 0 3px;line-height:1.35}
+.settings-link24{display:flex;align-items:center;gap:7px;min-height:54px;border:1px solid var(--line);border-radius:15px;background:var(--card);text-align:left;padding:12px 14px;font-size:calc(16px * var(--fontScale,1));font-weight:600}
+.settings-link24 span:first-of-type{flex:1}
+.settings-link24 span:last-of-type{font-size:20px;color:var(--muted);font-weight:400}
+.settings-link24 .developer-lock{flex:none;margin-right:0}
+#app[data-page="split"] .split-title24{margin:10px 0 22px}
+#app[data-page="split"] .split-days24{margin-bottom:16px}
+#app[data-page="split"] .split-template24{margin-bottom:15px}
+#app[data-page="split"] .split-days24>.wide,#app[data-page="split"] .split-template24>.wide{margin-top:11px}
+#app[data-page="split"] .split-note24{display:block;line-height:1.45;margin:3px 0 0}
+#app[data-page="split"] .split-template24>.row{padding-bottom:7px}
+
+
+/* 2.2 Golden Era — arcade-only visual refresh; Training screens retain their existing theme. */
+.games-hero{background:#F4E4BC;color:#2C4938;border:1px solid #C4A978;border-radius:15px;padding:14px}
+.games-hero h2{color:#304C38}.games-hero p{color:#6C5735;margin:5px 0 11px}
+.games-hero canvas{display:block;width:100%;height:auto;border:2px solid #624A32;border-radius:5px;image-rendering:pixelated;background:#DDBA79}
+#gymGame{background:#F2E3BD;color:#3F3327;padding:max(12px,env(safe-area-inset-top,0px)) 12px max(12px,env(safe-area-inset-bottom,0px))}
+.gym-wrap{width:min(100%,520px);gap:9px}
+.gym-top{min-height:42px;background:#3A5A44;color:#FFF1D2;border:2px solid #54412C;border-radius:5px;padding:4px 7px;font:700 13px ui-monospace,monospace;letter-spacing:.015em}
+.gym-top>span:first-child{color:#F5D284}.gym-top>span:nth-child(2){font-size:16px;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.gym-top button{background:#F0D7A4;color:#4A3828;border:1px solid #9B7948;border-radius:3px}
+.gym-meter{height:8px;background:#BDAC88;border:1px solid #8B7752;border-radius:2px}.gym-meter i{background:#C88B36}
+.gym-scorecard{background:#3A5A44;color:#FFF0CD;border:2px solid #6F5536;border-radius:5px;box-shadow:inset 0 1px #E0BF7D50;padding:8px 10px}
+.gym-scorecard span:first-child{color:#F6CC72;font-size:22px;font-variant-numeric:tabular-nums}
+.gym-task{color:#3C513C;font-size:21px}.gym-instruction{color:#624F38;font-size:13px;line-height:1.35}
+.gym-scene{border:3px solid #765537;border-radius:5px;background:#D7BD88;aspect-ratio:320/220;max-height:56dvh;object-fit:contain;image-rendering:pixelated;box-shadow:0 3px 0 #C5AA74}
+.gym-alt{color:#4F4431;background:#E6CFA1;border:1px solid #B99A65;border-radius:4px;min-height:38px}
+.gym-result{background:#F7E9C9;color:#3B4C39;border:2px solid #8D734D;box-shadow:0 4px 0 #C5A66F}
+.gym-result h2{color:#34543D}.gym-result small{color:#805F34}
+.gym-result .primary{background:#41694A;color:#FFF1D2}
+.gym-result .bc-bubble,.gym-result .bc-bubble:before{background:#FFF4D9;color:#392C23;border-color:#584431}
+@media(max-width:390px){#gymGame{padding-inline:8px}.gym-wrap{gap:7px}.gym-top{font-size:12px}.gym-scorecard{padding:7px 8px}}
 
 </style></head><body><main id="app"></main><nav id="nav"></nav><dialog id="modal"></dialog><aside id="bcCoachPopup" aria-label="Coach Cabeza feedback" hidden></aside><div id="undoToast" role="status" hidden><span id="undoText">Set deleted</span><button type="button" onclick="undoDelete()">Undo</button></div><script src="gym-duty.js"></script><script>
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), uid=()=>crypto.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2), key='training-v1';
@@ -740,8 +805,8 @@ function libraryEquipmentFields(type,id){let e=lib(id),old=weightConfig(e),c=old
 function saveLibraryEquipment(id){let e=lib(id),type=$('#libEquipmentType').value,c=equipmentDefaults(e,type);if(isPlate(type)){let b=$('#libEquipmentBase').value;if(b===''||!Number.isFinite(Number(b))||Number(b)<0){alert('Enter a valid base weight.');return}c.base=Number(b);c.mode=$('#libEquipmentMode').value;c.kind=type==='plates'?'plates':weightConfig(e).kind==='smith'?'smith':'barbell';if(type==='plates')c.logPerSide=c.mode==='pair'&&$('#libLogMode').value==='side'}else if(type==='body'){c.assistance=$('#libAssistance').value==='assistance'}else if(type==='ez'){c.step=5}else{let step=Number($('#libStep').value);if(!Number.isFinite(step)||step<.1){alert('Enter a positive increment.');return}c.step=round(step);if(type==='stack'){let text=$('#libValues').value.trim();if(text){let a=text.split(',').map(x=>+x.trim());if(a.some(n=>!Number.isFinite(n)||n<0)||a.length>500){alert('Enter available weights separated by commas.');return}c.values=[...new Set(a)].sort((a,b)=>a-b)}}}e.equipment=c;delete e.equipmentHint;e.mode=c.mode;e.nextLoad=null;qtUse('library');closeM();update()}
 function createSave(){let name=nameFormat($('#en').value);if(!name)return;let category=$('#categorySelect').value||null,existing=S.lib.find(e=>e.name.toLowerCase()===name.toLowerCase());if(existing){if(!existing.archived){alert('An exercise with that name already exists. Select it from the library.');return}existing.archived=false;existing.category=category;if(picker)addChosen(existing.id);else{closeM();update()}return}let id=uid(),type=$('#em').value,e={id,name,category,mode:'total',inc:null,reference:[],notes:''};e.equipment=equipmentDefaults(e,type||inferEquipment(e));e.mode=e.equipment.mode;S.lib.push(e);if(picker)addChosen(id);else{closeM();update()}}
 
-let settingOpen={routine:true,display:false,data:false};
-function settings(){return `<h1 class="main-screen-title">Settings</h1><details class="setting-section setting-group" data-tour-area="routine" ${settingOpen.routine?'open':''} ontoggle="settingOpen.routine=this.open"><summary>Routine & Equipment</summary><div class="card setting-content menu-list">${menuRow('Workout Split',"go('split')")}${menuRow('Exercise Library',"go('library')")}</div></details><details class="setting-section setting-group" data-tour-area="display" ${settingOpen.display?'open':''} ontoggle="settingOpen.display=this.open"><summary>Appearance & Progress</summary><div class="card setting-content stack">${appearanceSettings()}<div class="row">Goal Weight Increment<select onchange="S.inc=Number(this.value);update()">${[1,2.5,5,10].map(n=>`<option ${S.inc===n?'selected':''}>${n}</option>`).join('')}</select></div><label class="setting-check">Completed Comparisons<input type="checkbox" ${S.comparisons!==false?'checked':''} onchange="S.comparisons=this.checked;update()"></label><label class="setting-check">Live Weight & Rep Arrows<input type="checkbox" ${S.arrows!==false?'checked':''} onchange="S.arrows=this.checked;update()"></label></div></details><details class="setting-section setting-group" data-tour-area="data" ${settingOpen.data?'open':''} ontoggle="settingOpen.data=this.open"><summary>Data & Updates</summary><div class="card setting-content menu-list">${menuRow('Check for Updates','checkUpdates(true)')}${menuRow('Export Backup','backup()')}${menuRow('Restore Backup',"$('#import').click()") }<input hidden id="import" type="file" accept=".json,application/json" onchange="restore(this)"><small>Stored on this device. Export regularly.</small></div></details><div class="card settings-extra"><label class="bc-coach-row"><span>Coach Mode<small>Occasional feedback from Coach Cabeza</small></span><input type="checkbox" role="switch" aria-label="Coach Mode" ${S.coachMode!==false?'checked':''} onchange="setCoachMode(this.checked)"></label><label class="bc-coach-row"><span>Quick Tips<small>Discover features with occasional tips</small></span><input type="checkbox" role="switch" aria-label="Quick Tips" ${S.quickTips.enabled?'checked':''} onchange="qtEnable(this.checked)"></label>${menuRow('Replay Tour','replayCoach()')}${menuRow(lockIcon()+' Developer Mode','developerGate()')}</div><small class="version-label">Training 2.1.1 · Pounds</small>`}
+let settingOpen={routine:false,display:false,progress:false,coach:false,data:false};
+function settings(){return `<h1 class="main-screen-title">Settings</h1><details class="setting-section setting-group" data-tour-area="routine" ${settingOpen.routine?'open':''} ontoggle="settingOpen.routine=this.open"><summary>Routine & Equipment</summary><div class="card setting-content menu-list">${menuRow('Workout Split',"go('split')")}${menuRow('Exercise Library',"go('library')")}</div></details><details class="setting-section setting-group" data-tour-area="display" ${settingOpen.display?'open':''} ontoggle="settingOpen.display=this.open"><summary>Appearance & Progress</summary><div class="card setting-content stack">${appearanceSettings()}<div class="row">Goal Weight Increment<select onchange="S.inc=Number(this.value);update()">${[1,2.5,5,10].map(n=>`<option ${S.inc===n?'selected':''}>${n}</option>`).join('')}</select></div><label class="setting-check">Completed Comparisons<input type="checkbox" ${S.comparisons!==false?'checked':''} onchange="S.comparisons=this.checked;update()"></label><label class="setting-check">Live Weight & Rep Arrows<input type="checkbox" ${S.arrows!==false?'checked':''} onchange="S.arrows=this.checked;update()"></label></div></details><details class="setting-section setting-group" data-tour-area="data" ${settingOpen.data?'open':''} ontoggle="settingOpen.data=this.open"><summary>Data & Updates</summary><div class="card setting-content menu-list">${menuRow('Check for Updates','checkUpdates(true)')}${menuRow('Export Backup','backup()')}${menuRow('Restore Backup',"$('#import').click()") }<input hidden id="import" type="file" accept=".json,application/json" onchange="restore(this)"><small>Stored on this device. Export regularly.</small></div></details><div class="card settings-extra"><label class="bc-coach-row"><span>Coach Mode<small>Occasional feedback from Coach Cabeza</small></span><input type="checkbox" role="switch" aria-label="Coach Mode" ${S.coachMode!==false?'checked':''} onchange="setCoachMode(this.checked)"></label><label class="bc-coach-row"><span>Quick Tips<small>Discover features with occasional tips</small></span><input type="checkbox" role="switch" aria-label="Quick Tips" ${S.quickTips.enabled?'checked':''} onchange="qtEnable(this.checked)"></label>${menuRow('Replay Tour','replayCoach()')}${menuRow(lockIcon()+' Developer Mode','developerGate()')}</div><small class="version-label">Training 2.2 · Pounds</small>`}
 
 // Meaningful transitions only: never fade an entire view on each rep tap.
 let lastUI=null,modalEpoch=0,modalMotion=null,modalClosing=false,gripGesture=null;
@@ -757,7 +822,7 @@ function render(){let old=snapshotUI(),info=viewInfo();renderBase();tourHighligh
  let p=$('.progress>div');if(p&&old.progress!==null&&old.progress!==p.style.width)playUI(p,[{width:old.progress},{width:p.style.width}],{duration:190});
  const cards=[...document.querySelectorAll('#exerciseList > .exercise')],changed=cards.some(c=>{let a=old.cards.get(c.dataset.exerciseId);return a&&a.open!==!!c.querySelector('.exercise-content')});
  for(let c of cards){let a=old.cards.get(c.dataset.exerciseId),content=c.querySelector('.exercise-content'),b=c.getBoundingClientRect();if(!a){playUI(c,[{opacity:0,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:170});continue}
-  if(a.open!==!!content&&a.h>0&&b.height>0){let ghost=null;if(!content&&a.content){ghost=a.content;ghost.classList.add('collapse-ghost');ghost.setAttribute('aria-hidden','true');ghost.inert=true;c.appendChild(ghost)}let motion=playUI(c,[{height:a.h+'px',overflow:'hidden'},{height:b.height+'px',overflow:'hidden'}],{duration:180});if(ghost){if(motion)motion.finished.then(()=>ghost.remove(),()=>ghost.remove());else ghost.remove()}if(content)playUI(content,[{opacity:.35,transform:'translateY(-3px)'},{opacity:1,transform:'none'}],{duration:155})}
+  if(a.open!==!!content){if(content)playUI(content,[{opacity:.65},{opacity:1}],{duration:110})}
   else if(!changed&&Math.abs(a.y-b.top)>2)playUI(c,[{transform:`translateY(${a.y-b.top}px)`},{transform:'none'}],{duration:165});
   let check=c.querySelector('.done-icon');if(check&&!a.complete)playUI(check,[{transform:'scale(.55)',opacity:.2},{transform:'scale(1.12)',opacity:1,offset:.72},{transform:'scale(1)',opacity:1}],{duration:200})
  }
@@ -790,7 +855,7 @@ function reorderedById(items,ids){if(items.length!==ids.length||new Set(ids).siz
 function commitReorder(kind,ids,dayId){if(kind==='session'){let v=draft();if(!v)return false;let a=reorderedById(v.items,ids);if(!a)return false;v.items=a;v.dirty=true;qtUse('exercise-order');save();render();return true}
  if(kind==='days'){let a=reorderedById(S.days,ids);if(!a)return false;S.days=a;markCoach('home');qtUse('routine-order');update();return true}
  if(kind==='template'){let d=S.days.find(x=>x.id===dayId);if(!d)return false;let a=reorderedById(d.items,ids);if(!a)return false;d.items=a;qtUse('exercise-order');update();return true}return false}
-function split(){let d=S.days.find(x=>x.id===editDay)||S.days.find(x=>x.id===S.day)||S.days[0];return `<button class="plain subpage-back" onclick="go('settings')">‹ Settings</button><h1>Workout Split</h1><div class="card"><div id="dayReorder" class="reorder-list" data-order-kind="days">${S.days.map(x=>`<div class="reorder-row row line" data-reorder-id="${esc(x.id)}"><button class="plain reorder-label" onclick="editDay='${x.id}';render()">${esc(x.name)}</button>${d?.id===x.id?'<span class="up chosen-day">✓</span>':''}<span class="reorder-grip" aria-hidden="true">⋮⋮</span></div>`).join('')}</div>${btn('+ Workout Day','newDay()','wide')}</div>${d?`<div class="card" id="templateCard"><div class="row"><button class="plain split-name" onclick="dayMenu('${d.id}')">${esc(d.name)}</button>${btn('•••',`dayOptions('${d.id}')`,'plain')}</div><div id="templateReorder" class="reorder-list" data-order-kind="template" data-day-id="${esc(d.id)}">${d.items.map((t,i)=>`<div class="reorder-row row line" data-reorder-id="${esc(t.id)}"><button class="plain reorder-label" onclick="templateMenu('${d.id}',${i})"><strong>${esc(lib(t.id).name)}</strong><small>${t.n} sets</small></button><span class="reorder-grip" aria-hidden="true">⋮⋮</span></div>`).join('')}</div>${starterSlotsMarkup(d)}${btn('+ Exercise',`editDay='${d.id}';addPicker('template')`,'wide')}</div>`:''}<small>Hold and drag to reorder. Changes apply to future workouts.</small>`}
+function split(){let d=S.days.find(x=>x.id===editDay)||S.days.find(x=>x.id===S.day)||S.days[0];return `<button class="plain subpage-back" onclick="go('settings')">‹ Settings</button><h1 class="split-title24">Workout Split</h1><div class="card split-days24"><div id="dayReorder" class="reorder-list" data-order-kind="days">${S.days.map(x=>`<div class="reorder-row row line" data-reorder-id="${esc(x.id)}"><button class="plain reorder-label" onclick="editDay='${x.id}';render()">${esc(x.name)}</button>${d?.id===x.id?'<span class="up chosen-day">✓</span>':''}</div>`).join('')}</div>${btn('+ Workout Day','newDay()','wide')}</div>${d?`<div class="card split-template24" id="templateCard"><div class="row"><button class="plain split-name" onclick="dayMenu('${d.id}')">${esc(d.name)}</button>${btn('•••',`dayOptions('${d.id}')`,'plain')}</div><div id="templateReorder" class="reorder-list" data-order-kind="template" data-day-id="${esc(d.id)}">${d.items.map((t,i)=>`<div class="reorder-row row line" data-reorder-id="${esc(t.id)}"><button class="plain reorder-label" onclick="templateMenu('${d.id}',${i})"><strong>${esc(lib(t.id).name)}</strong><small>${t.n} sets</small></button></div>`).join('')}</div>${starterSlotsMarkup(d)}${btn('+ Exercise',`editDay='${d.id}';addPicker('template')`,'wide')}</div>`:''}<small class="split-note24">Hold and drag to reorder. Changes apply to future workouts.</small>`}
 function dayOptions(id){let d=S.days.find(x=>x.id===id);if(!d)return;modal(`<h2>${esc(d.name)}</h2><div class="menu-list">${menuRow('Rename Workout',`dayMenu('${id}')`)}${menuRow('Move Up',`moveDay('${id}',-1);closeM()`,'↑')}${menuRow('Move Down',`moveDay('${id}',1);closeM()`,'↓')}${menuRow('Delete Day',`deleteRoutineDay('${id}')`,'',true)}</div>`)}
 function deleteRoutineDay(id){if(!confirm('Delete this day and its unfinished session? Saved history stays.'))return;S.days=S.days.filter(d=>d.id!==id);delete S.drafts[id];if(S.day===id)S.day=S.days[0]?.id;editDay=null;closeM();update()}
 function dayMenu(id){let d=S.days.find(x=>x.id===id);modal(`<h2>Workout Name</h2><p><input id="dn" class="wide" value="${esc(d.name)}"></p>${btn('Save',`saveDayName('${id}')`,'primary')}`,{focus:'#dn'})}
@@ -1037,7 +1102,7 @@ function starterSlotsMarkup(d){let n=emptySlots(d);if(!n)return '';return `<div 
 function chooseStarterSlot(id){let d=S.days.find(x=>x.id===id);if(!d)return;editDay=id;markCoach('setup');tourOnPicker(id);save();addPicker('template')}
 function removeStarterSlot(id){let d=S.days.find(x=>x.id===id);if(!d||!emptySlots(d))return;d.unassigned=emptySlots(d)-1;update()}
 function openRoutineSetup(id){let d=S.days.find(x=>x.id===id);if(!d)return;tourOnSetup(id);S.day=id;editDay=id;tab='workout';workoutView='setup';expandedExerciseId=null;picker=null;markCoach('home');save();render();window.scrollTo(0,0)}
-function routineSetupScreen(){let d=S.days.find(x=>x.id===editDay)||S.days.find(x=>x.id===S.day);if(!d)return workoutHome();let count=d.items.length;return `<button class="plain subpage-back" onclick="showWorkoutHome()">‹ Workouts</button><button class="plain setup-title" aria-label="Rename ${esc(d.name)}" onclick="dayMenu('${d.id}')"><h1 class="main-screen-title">${esc(d.name)}</h1><span class="edit-symbol">✎</span></button>${tourPanel('setup')}<div class="card setup-card"><div id="setupExerciseList" class="reorder-list" data-order-kind="template" data-day-id="${esc(d.id)}">${d.items.map((t,i)=>`<div class="reorder-row row line" data-reorder-id="${esc(t.id)}"><button class="plain reorder-label" onclick="templateMenu('${d.id}',${i})"><strong>${esc(lib(t.id)?.name||'Exercise')}</strong><small>${t.n||3} sets</small></button><span class="reorder-grip" aria-hidden="true">⋮⋮</span></div>`).join('')}</div>${starterSlotsMarkup(d)}${btn('+ Exercise',`chooseStarterSlot('${d.id}')`,'wide setup-add')}</div><button type="button" class="primary setup-start" onclick="startPreparedRoutine('${d.id}')" ${count?'':'disabled'}>${count?'Start Workout':'Choose an Exercise to Start'}</button>${count&&emptySlots(d)?'<p class="muted setup-start-note">Unassigned slots won’t be included. Fill them later in Settings.</p>':''}`}
+function routineSetupScreen(){let d=S.days.find(x=>x.id===editDay)||S.days.find(x=>x.id===S.day);if(!d)return workoutHome();let count=d.items.length;return `<button class="plain subpage-back" onclick="showWorkoutHome()">‹ Workouts</button><button class="plain setup-title" aria-label="Rename ${esc(d.name)}" onclick="dayMenu('${d.id}')"><h1 class="main-screen-title">${esc(d.name)}</h1><span class="edit-symbol">✎</span></button>${tourPanel('setup')}<div class="card setup-card"><div id="setupExerciseList" class="reorder-list" data-order-kind="template" data-day-id="${esc(d.id)}">${d.items.map((t,i)=>`<div class="reorder-row row line" data-reorder-id="${esc(t.id)}"><button class="plain reorder-label" onclick="templateMenu('${d.id}',${i})"><strong>${esc(lib(t.id)?.name||'Exercise')}</strong><small>${t.n||3} sets</small></button></div>`).join('')}</div>${starterSlotsMarkup(d)}${btn('+ Exercise',`chooseStarterSlot('${d.id}')`,'wide setup-add')}</div><div class="setup-footer23"><button type="button" class="primary setup-start" onclick="startPreparedRoutine('${d.id}')" ${count?'':'disabled'}>${count?'Start Workout':'Choose an Exercise to Start'}</button>${count&&emptySlots(d)?'<p class="muted setup-start-note">Unassigned slots won’t be included. Fill them later in Settings.</p>':''}</div>`}
 function startPreparedRoutine(id){let d=S.days.find(x=>x.id===id);if(!d||!d.items.length)return;d.setupComplete=true;markCoach('setup');save();startRoutine(id)}
 function coachTip(id,title,body,skip=false){return tourModalTip(id,body)}
 
@@ -1055,7 +1120,7 @@ function developerPanel(){if(!devUnlocked)return developerGate();modal(`<h2>${lo
 function lockDeveloperMode(){devUnlocked=false;closeM()}
 function previewRibbon(){return `<div class="preview-mode-ribbon" role="status"><span>${lockIcon()} Preview Mode</span><button class="plain" onclick="exitPreview()">Exit</button></div>`}
 function rememberPreviewMode(){try{if(previewMode)sessionStorage.setItem(previewSessionKey,'1');else sessionStorage.removeItem(previewSessionKey)}catch{}}
-function resetProfileUI(){bcReset();if(gesture)finishGesture(true);clearTimeout(undoTimer);undoRecord=null;$('#undoToast').hidden=true;expandedExerciseId=null;editDay=null;historyFilter='';expandedHistory=null;historyMode='workouts';historyDate=todayKey();historyMonth=historyDate.slice(0,7)+'-01';picker=null;libraryCategory=null;libraryQuery='';progressPage='home';progressLiftId=null;openStrengthGroups.clear();settingOpen={routine:true,display:false,data:false};W=null;lastUI=null;closeM(true);showWorkoutHome()}
+function resetProfileUI(){bcReset();if(gesture)finishGesture(true);clearTimeout(undoTimer);undoRecord=null;$('#undoToast').hidden=true;expandedExerciseId=null;editDay=null;historyFilter='';expandedHistory=null;historyMode='workouts';historyDate=todayKey();historyMonth=historyDate.slice(0,7)+'-01';picker=null;libraryCategory=null;libraryQuery='';progressPage='home';progressLiftId=null;openStrengthGroups.clear();settingOpen={routine:false,display:false,progress:false,coach:false,data:false};W=null;lastUI=null;closeM(true);showWorkoutHome()}
 function switchProfile(toPreview,reset=false){
  // Save under the currently selected key BEFORE changing the routing flag. Never write one profile into the other key.
  if(!reset||!previewMode){if(!save()&&!confirm('Current changes could not be saved. Switch profiles anyway? Unsaved changes may be lost.'))return false}
@@ -1213,7 +1278,7 @@ function bcTestReaction(){let box=$('#bcPreviewReaction'),kind=$('#bcPreviewKind
 setInterval(bcIdleTick,30000);
 bindSheetGrip();bindKeyboardSheet();
 $('#modal').addEventListener('click',e=>{if(e.target===$('#modal')){let r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeM()}});
-async function checkUpdates(manual=false){try{let v=await fetch('./version.json',{cache:'no-store'}).then(r=>r.json());if(v.version!=='2.1.1'){if(confirm('Update available. Reload now?')){let reg=await navigator.serviceWorker?.getRegistration();await reg?.update();location.reload()}}else if(manual)alert('Training 2.1.1 is up to date.')}catch{if(manual)alert('Unable to check updates. Try again online.')}}
+async function checkUpdates(manual=false){try{let v=await fetch('./version.json',{cache:'no-store'}).then(r=>r.json());if(v.version!=='2.2'){if(confirm('Update available. Reload now?')){let reg=await navigator.serviceWorker?.getRegistration();await reg?.update();location.reload()}}else if(manual)alert('Training 2.2 is up to date.')}catch{if(manual)alert('Unable to check updates. Try again online.')}}
 
 // V2.0 profile, display, session recovery and bounded coaching.
 function v2Icon(which){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+(which==='settings'?'<path d="M9.7 3.2h4.6l.7 2.4 1.6.9 2.5-.6 2.3 4-1.7 1.8v1.8l1.7 1.8-2.3 4-2.5-.6-1.6.9-.7 2.4H9.7L9 19.6l-1.6-.9-2.5.6-2.3-4 1.7-1.8v-1.8L2.6 9.9l2.3-4 2.5.6L9 5.6z"/><circle cx="12" cy="12" r="3.1"/>':'<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="9" r="3"/><path d="M5.7 19c.4-4 3-5.5 6.3-5.5s5.9 1.5 6.3 5.5"/>')+'</svg>'}
@@ -1262,7 +1327,7 @@ function profileOnboard20(){
  const p=S.profile,step=Math.min(4,Math.max(0,Number(p.step)||0));
  const lines=[INTRO21[Math.min(2,p.intro21||0)],"What should I call you?","How much experience do you have in the gym?","What are you working toward?","Want to track your body weight over time? That's entirely up to you."];
  const field=step===0?'<p class="v20-disclosure">Your local profile and workouts stay on this device. No online account is required.</p>':step===1?`<label class="profile-field">Name or nickname<input id="profileInput20" maxlength="35" value="${esc(p.name)}" placeholder="Your name" autocomplete="off"></label>`:step===2||step===3?`<div class="profile-list">${profileOptions20(step===2?'experience':'goal').map(([id,n])=>`<button class="${p[step===2?'experience':'goal']===id?'selected':''}" onclick="profileChoice20('${id}')">${n}</button>`).join('')}</div>`:`<label class="profile-field">Body weight (lbs, optional)<input id="profileInput20" type="number" min="0.1" step="any" inputmode="decimal" value="${esc(p.weight||'')}" placeholder="Optional"></label>`;
- return `<div class="profile-onboard">${previewMode?previewRibbon():''}<small>Welcome · ${step+1} of 5</small><h1>${['Welcome to Training','Your profile','Experience','Your goal','Body weight'][step]}</h1>${bcMarkup(lines[step],{key:'profile-'+step+'-'+(p.intro21||0),pose:'smirk'})}<div class="card">${field}</div><div class="profile-actions">${step?btn('‹ Back','profileBack20()','plain'):''}${step===0?'':step===2||step===3?btn('Skip','profileNext20(true)','plain wide'):btn(step===4?'Finish setup':'Next','profileNext20(false)','primary')}</div>${step===4?btn('Skip for now','profileNext20(true)','plain wide'):''}</div>`;
+ return `<div class="profile-onboard">${previewMode?previewRibbon():''}<small>Welcome · ${step+1} of 5</small><h1>${['Welcome to Training','Your profile','Experience','Your goal','Body weight'][step]}</h1>${bcMarkup(lines[step],{key:'profile-'+step+'-'+(p.intro21||0),pose:'smirk'})}<div class="card">${field}</div>${step?'<div class="profile-actions">'+(step===1||step===4?btn(step===4?'Finish setup':'Next','profileNext20(false)','primary wide'):'')+'<div class="profile-secondary23">'+btn('‹ Back','profileBack20()','plain')+(step===2||step===3?btn('Skip','profileNext20(true)','plain'):step===4?btn('Skip for now','profileNext20(true)','plain'):'')+'</div></div>':''}</div>`;
 }
 function profileChoice20(id){S.profile[S.profile.step===2?'experience':'goal']=id;profileNext20(false)}
 function profileBack20(){S.profile.step=Math.max(0,S.profile.step-1);save();render()}
@@ -1325,7 +1390,7 @@ const guide20={
  home:['home','Let’s build your first workout. Tap Set up workout.','.routine-open-action',null],
  'setup-name':['setup','Give your workout a name. Tap the title to change it.','.setup-title','setup-exercises','Keep name'],
  'setup-exercises':['setup','Add your first exercise.','.slot-pick,.setup-add',null],
- 'setup-more':['setup','That’s your first exercise. Add another if you’d like.','.setup-add','setup-start'],
+ 'setup-more':['setup','That’s your first exercise. Add another or tap me to continue.','.setup-add','setup-start'],
  'setup-start':['setup','Tap Start workout to practice recording your training.','.setup-start',null],
  'session-open':['session','Tap the exercise tile to open it.','#exerciseList .head',null],
  'session-sets':['session','A set is a group of repetitions before you rest.','.exercise-content .swipe-shell .set.swipe','session-weight'],
@@ -1363,7 +1428,7 @@ const guide20={
  'library-equipment':['library','Tap an exercise in the library to configure its equipment. Different machines can use different weights.',null,'settings-display'],
  'settings-display':['settings','Choose a color theme or light and dark mode.','.palette-list','settings-size'],
  'settings-size':['settings','Need a better view? Change the text size here.','.setting-group[data-tour-area="display"] .seg','settings-coach'],
- 'settings-coach':['settings','Choose how often you hear from me. Yes, you can shut me up. Unbelievable.','.settings-extra','settings-data'],
+ 'settings-coach':['settings','Choose how often you hear from me. Yes, you can shut me up. Unbelievable.','.setting-group[data-tour-area="coach"]','settings-data'],
  'settings-data':['settings','Export backups occasionally. Your data is stored on this device.','.setting-group[data-tour-area="data"]','arcade'],
  arcade:['arcade','Think you could run a gym? Try Gym Duty during your next break.',null,'celebrate'],
  celebrate:['home','That’s it. You’re officially on my team.',null,'done','Finish tour']
@@ -1391,7 +1456,7 @@ tourNav=function(step){let i=tourSteps[step];if(!i)return;
  if(i.screen==='session'){let d=S.days.find(x=>x.id===S.onboarding.routineId)||S.days.find(d=>d.items.length);if(!d?.items.length){S.onboarding.step='home';showWorkoutHome();return}if(activeWorkout20()){alert('Finish your workout before returning to the practice tour.');showWorkoutHome();return}S.day=d.id;tab='workout';workoutView='session';let v=S.drafts[d.id];if(!v?.practice){delete S.drafts[d.id];draft();beginPractice20(d.id)}
   if(step==='session-open'||['session-order-why','session-order-example','session-order','session-variant-why','session-variant','session-flag-why','session-flag','session-skip-why','session-skip','session-finish'].includes(step))expandedExerciseId=null;else expandedExerciseId=S.drafts[d.id].items[0]?.id||null;
   save();render();return}
- if(i.screen==='settings'){if(step==='settings-display'||step==='settings-size')settingOpen.display=true;if(step==='settings-data')settingOpen.data=true;if(step==='settings-routine')settingOpen.routine=true}
+ if(i.screen==='settings'){if(step==='settings-display'||step==='settings-size')settingOpen.display=true;if(step==='settings-data')settingOpen.data=true;if(step==='settings-routine')settingOpen.routine=true;if(step==='settings-coach')settingOpen.coach=true}
  if(i.screen==='progress')progressPage='home';go(i.screen)
 };
 tourAdvance=function(){if(!tourActive())return;let info=tourSteps[S.onboarding.step],next=info?.next;if(!next)return;if(next==='done'){tourEnd('done');return}tourStep(next);tourNav(next)};
@@ -1429,7 +1494,7 @@ delete tourSteps['session-log-set'];delete guide20['session-log-set'];if(S.onboa
 function coachTap21(canvas){let el=canvas.closest('.bc-dialogue');if(!el)return;if(el.closest('#bcCoachPopup')){bcFinish(el);clearTimeout(bcRuntime.hiddenTimer);drawCabeza(canvas,'wag-left');el.classList.add('bonk21');if(!reducedMotion())navigator.vibrate?.(15);let line=el.querySelector('.bc-line');if(line)line.textContent=['Hey!','Easy on the coach.','Watch the head!'][Math.floor(Math.random()*3)];setTimeout(bcHidePopup,400);return}
  if(el.dataset.bcDone!=='1'){bcFinish(el);return}
  if(el.closest('.profile-onboard')&&S.profile.step===0){let n=S.profile.intro21||0;if(n<2){S.profile.intro21=n+1;save();render()}else profileNext20(false);return}
- if(el.closest('[data-tour]')){let o=S.onboarding;if(o.mode==='choose'&&o.intro<3){tourIntro20();return}if(tourActive()){let info=tourSteps[o.step];if(info?.screen!==tourScreen())tourContinue();else if(info?.next)tourAdvance();else{let t=$('#app .tour-highlight21');if(t)t.scrollIntoView({block:'nearest',behavior:'smooth'});el.classList.add('coach-nudge21');setTimeout(()=>el.classList.remove('coach-nudge21'),400)}return}}
+ if(el.closest('[data-tour]')){let o=S.onboarding;if(o.mode==='choose'&&o.intro<3){tourIntro20();return}if(tourActive()){let info=tourSteps[o.step];if(info?.screen!==tourScreen())tourContinue();else if(info?.next)tourAdvance();else{let t=$('#app .tour-highlight23');if(t)t.scrollIntoView({block:'nearest',behavior:'smooth'});el.classList.add('coach-nudge21');setTimeout(()=>el.classList.remove('coach-nudge21'),400)}return}}
  if(el.closest('.profile-onboard,[data-tour]'))return;
  if(el.closest('#gymGame .gym-result')){closeGym20();return}
  if(el.closest('.tour-sheet-tip'))return;
@@ -1437,17 +1502,22 @@ function coachTap21(canvas){let el=canvas.closest('.bc-dialogue');if(!el)return;
 }
 const bcFinish21=bcFinish;bcFinish=function(el){bcFinish21(el);let care=el.querySelector('.bc-caret');if(care){if(el.closest('#bcCoachPopup'))care.textContent='Tap Coach to dismiss';else if(el.closest('[data-tour],.profile-onboard'))care.textContent=el.closest('.profile-onboard')&&S.profile.step!==0?'Follow the instruction':el.closest('[data-tour]')&&S.onboarding.mode==='choose'&&S.onboarding.intro>=3?'Choose a tour':el.closest('[data-tour]')&&tourActive()&&tourSteps[S.onboarding.step]?.screen!==tourScreen()?'Tap Coach to resume':el.closest('[data-tour]')&&tourActive()&&!tourSteps[S.onboarding.step]?.next?'Follow the instruction':'Tap Coach to continue';else if(el.closest('.gym-result'))care.textContent='Tap Coach to return';else care.textContent=''}}
 const oldAdvance21=bcAdvance;bcAdvance=function(button){if(button.closest('[data-tour],.profile-onboard,#bcCoachPopup,.gym-result')){let c=button.closest('.bc-dialogue')?.querySelector('canvas');if(c)coachTap21(c)}else oldAdvance21(button)};
+function coachOutline23(el){
+ if(!el||el.disabled||!el.getBoundingClientRect().height)return null;
+ if(el.matches('.head'))el=el.closest('.exercise')||el;
+ if(el.matches('.set.swipe'))el=el.closest('.swipe-shell')||el;
+ if(!el.getBoundingClientRect().height)return null;
+ el.classList.add('tour-highlight23');
+ return el;
+}
 tourHighlight=function(root){
  if(!tourActive()||!root)return;let o=S.onboarding,i=tourSteps[o.step];if(!i||i.screen!==tourScreen()||!i.target)return;
  if(o.step==='session-order'&&(draft()?.items.length||0)<2)return;
+ // Passive explanations need no pointer. Never ring the flex-filled list.
+ if(i.target==='#exerciseList')return;
  let selector=o.step==='home'?'.tour-home-target .routine-open-action':i.target;
- let el=root.querySelector(selector);if(!el||el.disabled||!el.getBoundingClientRect().height)return;
- el.classList.add('tour-highlight21');
- // Use a filled pulse ONLY for self-contained action controls; never paint over a tile, table or previous-workout text.
- const primaryAction=el.matches('.routine-open-action,.setup-start,.weight-control,.complete-action .primary,.step button,.actions21 button,.slot-pick,.setup-add')&&!el.matches('.head,.head-main,.exercise-menu21');
- el.classList.add(primaryAction?'tour-glow21':'tour-outline22');
- // Text-entry prompts receive a directional indicator beside the real field, not above unrelated content.
- if(el.matches('input,.setup-title'))el.classList.add('tour-arrow22');
+ let el=o.step==='setup-exercises'?(root.querySelector('.slot-pick')||root.querySelector('.setup-add')):root.querySelector(selector);
+ coachOutline23(el);
 };
 function askCoach21(){bcHidePopup();modal('<h2>Ask Coach</h2>'+bcMarkup('What can I help you with?',{key:'ask21',pose:'smirk'})+'<div class="menu-list">'+[
  ['Change my workout routine','split','.setup-title,#dayReorder','Open a workout to rename it, add exercises or change the split.'],
@@ -1459,8 +1529,22 @@ function askCoach21(){bcHidePopup();modal('<h2>Ask Coach</h2>'+bcMarkup('What ca
  ['Replay tutorial','tour',null,'Practice without changing your actual training history.']
  ].map(([q,t,sel,line],i)=>'<details class="ask-item21"><summary>'+esc(q)+'</summary><p>'+esc(line)+'</p>'+btn('Show me',t==='tour'?'closeM(true);tourReplay()':`coachShow21(${i})`,'wide')+'</details>').join('')+'</div>')}
 const HELP21=[['split','#dayReorder'],['workout','.exercise-menu21'],['library','.library-search'],['history','.calendar-grid'],['progress','.progress-home-card'],['workout','.routine-resume,.recovery-banner']];
-function coachShow21(i){closeM(true);let [view,sel]=HELP21[i];if(i===1&&activeWorkout20())startRoutine(activeWorkout20());else go(view);requestAnimationFrame(()=>{let x=$(sel);if(x){x.classList.add('tour-highlight21','tour-outline22');x.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(()=>x.classList.remove('tour-highlight21','tour-outline22'),5500)}})}
-const settings21base=settings;settings=function(){return settings21base().replace('<div class="card settings-extra">','<div class="card settings-extra"><div class="setting-caption21">Coach Cabeza</div><label class="profile-field">Coach frequency<select onchange="S.coachFrequency=this.value;update()"><option value="regular" '+(S.coachFrequency==='regular'?'selected':'')+'>Regular</option><option value="context" '+(S.coachFrequency==='context'?'selected':'')+'>Milestones only</option><option value="quiet" '+(S.coachFrequency==='quiet'?'selected':'')+'>Occasional</option></select></label>'+menuRow('Ask Coach','askCoach21()'))};
+function coachShow21(i){closeM(true);let [view,sel]=HELP21[i];if(i===1&&activeWorkout20())startRoutine(activeWorkout20());else go(view);requestAnimationFrame(()=>{let x=coachOutline23($(sel));if(x){x.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(()=>x.classList.remove('tour-highlight23'),5500)}})}
+function settingGroup24(key,title,body){
+ return `<details class="setting-section setting-group settings-group24" data-tour-area="${key}" ${settingOpen[key]?'open':''} ontoggle="if(this.isConnected)settingOpen.${key}=this.open"><summary>${title}</summary><div class="settings-content24">${body}</div></details>`;
+}
+function settingSelect24(label,value,options,action){
+ return `<label class="setting-select24"><span>${label}</span><select aria-label="${label}" onchange="${action}">${options.map(([id,n])=>`<option value="${id}" ${String(value)===String(id)?'selected':''}>${n}</option>`).join('')}</select></label>`;
+}
+settings=function(){
+ if(tourActive()&&tourScreen()==='settings'){let focus={'settings-routine':'routine','settings-display':'display','settings-size':'display','settings-coach':'coach','settings-data':'data'}[S.onboarding.step];if(focus)for(let k of Object.keys(settingOpen))settingOpen[k]=k===focus}
+ let routine=menuRow('Workout Split',"go('split')")+menuRow('Exercise Library',"go('library')");
+ let appearance=appearanceSettings();
+ let progress=settingSelect24('Weight Increment',S.inc,[1,2.5,5,10].map(n=>[n,n+' lbs']),'S.inc=Number(this.value);update()')+`<label class="setting-check">Completed Comparisons<input type="checkbox" ${S.comparisons!==false?'checked':''} onchange="S.comparisons=this.checked;update()"></label><label class="setting-check">Live Weight &amp; Rep Arrows<input type="checkbox" ${S.arrows!==false?'checked':''} onchange="S.arrows=this.checked;update()"></label>`;
+ let coach=settingSelect24('Coach frequency',S.coachFrequency,[['regular','Regular'],['context','Milestones only'],['quiet','Occasional']],'S.coachFrequency=this.value;update()')+settingSelect24('Coaching style',S.coachStyle,[['tough','Tough love'],['balanced','Balanced'],['friendly','Friendly'],['quiet','Quiet'],['off','Off']],'setCoachStyle20(this.value)')+`<label class="bc-coach-row"><span>Quick Tips<small>Discover features with occasional tips</small></span><input type="checkbox" role="switch" aria-label="Quick Tips" ${S.quickTips.enabled?'checked':''} onchange="qtEnable(this.checked)"></label>`+menuRow('Ask Coach','askCoach21()')+menuRow('Replay Tour','replayCoach()');
+ let data=menuRow('Check for Updates','checkUpdates(true)')+menuRow('Export Backup','backup()')+menuRow('Restore Backup',"$('#import').click()")+'<input hidden id="import" type="file" accept=".json,application/json" onchange="restore(this)"><small class="setting-note24">Stored on this device. Export regularly.</small>';
+ return '<h1 class="main-screen-title">Settings</h1><div class="settings-list24">'+settingGroup24('routine','Routine &amp; Equipment',routine)+settingGroup24('display','Appearance',appearance)+settingGroup24('progress','Workout &amp; Progress',progress)+settingGroup24('coach','Coach Cabeza',coach)+settingGroup24('data','Data &amp; Updates',data)+`<button class="settings-link24" onclick="developerGate()">${lockIcon()}<span>Developer Mode</span><span aria-hidden="true">›</span></button></div><small class="version-label">Training 2.2 · Pounds</small>`;
+};
 bcCanSpeak=function(session,allowHome=false){if(!session||S.coachMode===false||['quiet','off'].includes(S.coachStyle)||tourBlocking()||window.gym20Running||document.hidden||gesture||$('#modal').open||!$('#undoToast').hidden||isTextEditor(document.activeElement)||!$('#bcCoachPopup').hidden||S.drafts[session.id]?.practice)return false;if(tab!=='workout'||(workoutView!=='session'&&!(allowHome&&workoutView==='home')))return false;if(workoutView==='session'&&bcSession()?.key!==session.key)return false;let gap=S.coachFrequency==='quiet'?180000:S.coachFrequency==='context'?40000:50000;return Date.now()-bcRuntime.lastTime>=gap&&(bcRuntime.usage.get(session.key)||0)<12};
 bcAfterCompletion=function(e){let k=bcCompletionKind(e);if(k)bcMaybe(k,bcSession(),k==='record'?.95:k==='improved'?.8:.48)};
 bcAfterFinish=function(session){let epoch=profileEpoch;setTimeout(()=>{if(epoch===profileEpoch&&workoutView==='home')bcMaybe('finish',session,.85,true)},500)};
