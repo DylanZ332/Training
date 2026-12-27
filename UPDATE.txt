@@ -1,0 +1,27 @@
+CABEZA'S GYM — V2.1
+Existing GitHub Pages project: upload the CONTENTS of this ZIP into the same
+published folder (not a new nested folder). Keep the same site address.
+Replace the previous index.html, manifest.json, sw.js, version.json and icons.
+Upload the new art/ and icons/ directories, all manifest-*.json and install-*.html files.
+The existing local workout data key (training-v1) and backup format are unchanged.
+Export a backup before updating, or before changing Home Screen installations.
+
+Settings > Appearance & Progress > App icon:
+Choose Barbell pose or Head only and one of six colors. On iPhone the website
+cannot directly replace an existing Home Screen icon. Open its installation
+page in Safari and use Share > Add to Home Screen. iOS may store separate web-app
+installations separately, so export/restore your backup if needed. The in-app
+choice is saved regardless.
+
+Gym Duty is now in Arcade only. Six continuous tasks use the approved old-school
+pixel backgrounds. Pull trash away from the bin and release to launch.
+Tighten the Bolts was removed.
+
+Exercise flags from previous workouts clear on completion; flags made during
+the current workout are held for the next workout. Legacy notes are kept as
+read-only history. Workout-level notes remain separate. Exercise order persists
+for future routines, and removing an exercise removes the routine slot, not
+the library exercise or saved history.
+
+Tested JavaScript startup and state transitions using a simulated DOM; full
+browser and physical iPhone testing still pending.
