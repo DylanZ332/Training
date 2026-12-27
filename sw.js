@@ -1,4 +1,4 @@
-const CACHE='training-v221';
+const CACHE='training-v222';
 const CORE=['./','./index.html'];
 const OPTIONAL=['./version.json','./big-cabeza.png','./manifest.json','./icon.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);await Promise.allSettled(OPTIONAL.map(x=>c.add(x)));await self.skipWaiting()})()));

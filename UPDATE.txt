@@ -1,5 +1,5 @@
-CABEZA'S GYM — V2.2.1
-Settings restoration and rounded Home Screen icon artwork
+CABEZA'S GYM — V2.2.2
+Compact header spacing and borderless Home Screen icon artwork
 
 Before updating, go to Settings > Data & Updates > Export Backup.
 Extract this ZIP. Upload ALL extracted files into the same published GitHub
@@ -12,12 +12,11 @@ individually expandable sections — Routine & Equipment, Appearance,
 Workout & Progress, Coach Cabeza, Data & Updates — and a separate locked
 Developer Mode row. Appearance retains color, text size, light/dark and
 equipment styles, with the new App icon and Flag color rows at the bottom.
-The iPhone toolbar has additional minimum safe-area spacing.
+The toolbar uses the original compact clearance: the real device safe area plus 9px. No additional fixed minimum padding.
 
 ICONS
 All six colors and both poses retain the approved Cabeza pixel artwork.
-Square bevels were replaced with a full-bleed background and inset rounded
-rim. PNGs remain opaque squares so iOS applies its own Home Screen mask.
+Every icon uses one flat, full-bleed background color. All borders and rims were removed. PNGs remain opaque squares so iOS applies its own Home Screen mask.
 The settings thumbnails and installation pages preview rounded corners.
 Select the icon and use Copy Safari link, paste it into Safari, then
 Share > Add to Home Screen. Existing icons might not update in place.
