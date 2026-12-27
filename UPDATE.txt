@@ -1,26 +1,34 @@
-CABEZA'S GYM — V2.1.1 (settings and icon hotfix)
+CABEZA'S GYM — V2.2.1
+Settings restoration and rounded Home Screen icon artwork
 
-Before updating: Settings > Data & Updates > Export Backup.
+Before updating, go to Settings > Data & Updates > Export Backup.
+Extract this ZIP. Upload ALL extracted files into the same published GitHub
+Pages folder as the existing app. Replace matching filenames, keep the same
+website address, and do not clear browser storage. No nested folders required.
 
-GitHub Pages: extract this ZIP. Upload ALL the extracted files into the same
-published folder as your current app, replacing files with matching names.
-Everything is at the top level now; no new nested folders are needed.
-Keep your existing website address and do not delete your current Home Screen
-app or clear browser storage. Old art/ and icons/ folders can remain unused.
+SETTINGS
+The archived December 22 V2.1.3/V2.2 settings screen is restored: five compact,
+individually expandable sections — Routine & Equipment, Appearance,
+Workout & Progress, Coach Cabeza, Data & Updates — and a separate locked
+Developer Mode row. Appearance retains color, text size, light/dark and
+equipment styles, with the new App icon and Flag color rows at the bottom.
+The iPhone toolbar has additional minimum safe-area spacing.
 
-The original storage key (training-v1), workout history and backup format
-are unchanged. The previous compact settings layout, gear, Coach frequency
-and Ask Coach have been restored. Icon previews are built into the app.
-Flag and app icon choices remain available in Appearance & Progress.
+ICONS
+All six colors and both poses retain the approved Cabeza pixel artwork.
+Square bevels were replaced with a full-bleed background and inset rounded
+rim. PNGs remain opaque squares so iOS applies its own Home Screen mask.
+The settings thumbnails and installation pages preview rounded corners.
+Select the icon and use Copy Safari link, paste it into Safari, then
+Share > Add to Home Screen. Existing icons might not update in place.
+Back up first, because separate installations may have separate local data.
 
-For a new Home Screen icon: choose it in Settings > Appearance & Progress >
-App icon. Copy Safari link and paste it in Safari. Use Share > Add to Home
-Screen. A web app cannot reliably change an existing iOS Home Screen icon
-in place. Export a backup before installing a separate copy, because separate
-installations may have separate local storage.
+WORKOUTS AND ARCADE
+Current workout flags, persistent order, permanent removal from routine,
+resume prompts, and six Gym Duty scenes remain unchanged. The original
+storage key (training-v1), workout history and backup format are unchanged.
 
-Workout flags, persistent exercise order, resume prompts and Gym Duty's six
-approved scenes and slingshot mechanic remain unchanged.
-
-Automated JavaScript, storage and asset checks passed. Physical iPhone and
-browser visual testing and speed measurements have not been performed.
+Validation: automated simulated-DOM checks of settings, persistence,
+icon paths and assets, workout state and arcade logic passed. The new
+icon artwork was visually inspected. Physical iPhone layout and performance
+still require confirmation.
