@@ -1,5 +1,21 @@
-const CACHE='training-v21';
-const CORE=["./","./index.html","./version.json","./sw.js","./big-cabeza.png","./manifest.json","./icon.png","./icon-512.png","./install-barbell-chalk.html","./install-barbell-golden.html","./install-barbell-graphite.html","./install-barbell-olive.html","./install-barbell-oxblood.html","./install-barbell-steel.html","./install-head-chalk.html","./install-head-golden.html","./install-head-graphite.html","./install-head-olive.html","./install-head-oxblood.html","./install-head-steel.html","./manifest-barbell-chalk.json","./manifest-barbell-golden.json","./manifest-barbell-graphite.json","./manifest-barbell-olive.json","./manifest-barbell-oxblood.json","./manifest-barbell-steel.json","./manifest-head-chalk.json","./manifest-head-golden.json","./manifest-head-graphite.json","./manifest-head-olive.json","./manifest-head-oxblood.json","./manifest-head-steel.json","./art/bench.png","./art/coach-hatless.png","./art/coach-shake-left.png","./art/coach-shake-right.png","./art/coach-stern.png","./art/coach-wince.png","./art/lights-0.png","./art/lights-1.png","./art/lights-2.png","./art/lights-3.png","./art/lights-4.png","./art/lights-5.png","./art/lights-6.png","./art/lights-7.png","./art/lights.png","./art/patrol.png","./art/plate-10.png","./art/plate-25.png","./art/plate-45.png","./art/poster-iron-club.png","./art/rack.png","./art/trash.png","./art/windows.png","./icons/barbell-chalk-192.png","./icons/barbell-chalk-512.png","./icons/barbell-golden-192.png","./icons/barbell-golden-512.png","./icons/barbell-graphite-192.png","./icons/barbell-graphite-512.png","./icons/barbell-olive-192.png","./icons/barbell-olive-512.png","./icons/barbell-oxblood-192.png","./icons/barbell-oxblood-512.png","./icons/barbell-steel-192.png","./icons/barbell-steel-512.png","./icons/head-chalk-192.png","./icons/head-chalk-512.png","./icons/head-golden-192.png","./icons/head-golden-512.png","./icons/head-graphite-192.png","./icons/head-graphite-512.png","./icons/head-olive-192.png","./icons/head-olive-512.png","./icons/head-oxblood-192.png","./icons/head-oxblood-512.png","./icons/head-steel-192.png","./icons/head-steel-512.png"];
-self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);await Promise.allSettled(['./manifest.json','./icon.png'].map(x=>c.add(x)));await self.skipWaiting()})())});
-self.addEventListener('activate',e=>{e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith('training-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})())});
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;e.respondWith(fetch(e.request).then(r=>{if(r.ok){let copy=r.clone();caches.open(CACHE).then(c=>c.put(e.request,copy)).catch(()=>{})}return r}).catch(async()=>await caches.match(e.request)||(e.request.mode==='navigate'?await caches.match('./index.html'):null)||Response.error()))});
+const CACHE='training-v211';
+const CORE=['./','./index.html'];
+const OPTIONAL=['./version.json','./big-cabeza.png','./manifest.json','./icon.png','./icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);await Promise.allSettled(OPTIONAL.map(x=>c.add(x)));await self.skipWaiting()})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith('training-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
+self.addEventListener('fetch',e=>{
+ if(e.request.method!=='GET')return;
+ const u=new URL(e.request.url);if(u.origin!==self.location.origin)return;
+ const scope=new URL(self.registration.scope),relative=u.pathname.slice(scope.pathname.length);
+ if(!u.pathname.startsWith(scope.pathname))return;
+ const root=relative===''||relative==='index.html',install=/^install-[a-z]+-[a-z]+\.html$/.test(relative);
+ e.respondWith((async()=>{
+ const c=await caches.open(CACHE);
+ if(e.request.mode!=='navigate'&&relative!=='version.json'){const hit=await c.match(e.request);if(hit)return hit}
+ try{const res=await fetch(e.request,{cache:root||install||relative==='version.json'?'no-cache':'default'});if(res.ok){await c.put(e.request,res.clone());return res}if(!root&&!install)return res;}catch{}
+ const hit=await c.match(e.request);if(hit)return hit;
+ if(root){const shell=await c.match('./index.html');if(shell)return shell}
+ if(install)return new Response('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>Icon installation</title><h1>Installation page unavailable</h1><p>Reconnect to the internet and reload this page in Safari. Your workout data has not been changed.</p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+ return Response.error();
+ })());
+});
