@@ -1,42 +1,14 @@
-Cabeza’s Gym V3.0
+Cabeza’s Gym V3.1
 Review build
 
 Before updating
 1. Export your backup in Settings > Data & Updates. Export any dialogue edits in Dialogue Studio separately.
 2. Extract this ZIP. Upload the contents to the same GitHub Pages folder, keeping index.html at the same level as before. If you published a custom dialogue-pack.js, keep your own copy in place of the blank one.
-3. Open the existing app while online, then close and reopen it. Check the bottom of Settings for 3.0. Keep existing website data.
+3. Open the existing app while online, then close and reopen it. Check the bottom of Settings for 3.1. Keep existing website data.
 
 Review on iPhone
-• Scroll a long workout with a tile open, then close the keyboard and scroll again. The bottom tabs should stay at the bottom and the top controls should clear the status bar.
-• Tap an exercise title to expand or collapse it. Check the upper-right ••• menu for Flag, Variants and management. Swipe left to skip, right to flag. Check Undo.
-• Change reps, add a set and complete the exercise. Check that a prior flag clears. A new reminder set during this workout stays for next time.
-• Drag a tile, finish, then start the same routine again. Manual ordering takes priority. Without a manual reorder, the exercises you complete follow completion order the next time. Skipped slots stay in place. Earlier workout history is unchanged.
-• Try both practice tours. The reps step now leads to Add set. Try Previous, tap Coach and verify your custom dialogue.
-• Check Settings, App icon, History, Progress and Arcade.
-
-DIALOGUE STUDIO
-Settings > Developer Mode > Dialogue Studio (existing password).
-Dialogue entries grouped into Welcome & profile, Tutorial, three coaching
-styles, Quick tips, Ask Coach, Recovery & system, and Gym Duty.
-Search by situation, wording, or category. Each entry describes when it plays.
-Preview, edit, save, or restore original text. Add up to 24 alternatives per
-reaction pool or up to 8 extra explanation bubbles before a tutorial instruction.
-Existing tutorial button events, screen navigation, and highlighting are preserved.
-Normal UI labels, calculations, and new trigger logic are not editable here.
-
-Edits save locally, separately from workout data and new-user preview data.
-Export backup (JSON) to keep your dialogue safe. Import JSON to restore it.
-To share edits with testers, Export for GitHub (.js) in Dialogue Studio.
-Upload the exported dialogue-pack.js to the app's existing GitHub Pages folder.
-Testers receive published dialogue on the next online app reload. Local edits
-override published content; Clear local edits returns to published wording.
-Keep your customized dialogue-pack.js when applying future app updates.
-The included pack is empty, using built-in defaults until you publish.
-The developer password is a casual access gate, not server-side authentication.
-
-WELCOME
-Restored the earlier three-message intro, including "Training is hard enough.
-Tracking it shouldn't be." Continue and Back navigate one bubble at a time.
-After profile setup, new users choose a complete or essentials tour directly.
-Use Reset Preview to test the genuine first-run flow without changing workouts.
-
+• Resume a workout and check the spacing between all three choices.
+• Open a tile and check the padding below Complete exercise and Undo completion.
+• Hold a tile. The list should stay in place and retain its normal card sizes.
+• Drag past nearby tiles or near the edge to scroll. Release to save the order.
+• Check that sets, flags and completed exercises move with their cards.
