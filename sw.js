@@ -1,6 +1,6 @@
-const CACHE='training-v222';
+const CACHE='training-v300';
 const CORE=['./','./index.html'];
-const OPTIONAL=['./version.json','./big-cabeza.png','./manifest.json','./icon.png','./icon-512.png'];
+const OPTIONAL=['./version.json','./dialogue-pack.js','./big-cabeza.png','./manifest.json','./icon.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);await Promise.allSettled(OPTIONAL.map(x=>c.add(x)));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith('training-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{
@@ -11,9 +11,10 @@ self.addEventListener('fetch',e=>{
  const root=relative===''||relative==='index.html',install=/^install-[a-z]+-[a-z]+\.html$/.test(relative);
  e.respondWith((async()=>{
  const c=await caches.open(CACHE);
- if(e.request.mode!=='navigate'&&relative!=='version.json'){const hit=await c.match(e.request);if(hit)return hit}
- try{const res=await fetch(e.request,{cache:root||install||relative==='version.json'?'no-cache':'default'});if(res.ok){await c.put(e.request,res.clone());return res}if(!root&&!install)return res;}catch{}
+ if(e.request.mode!=='navigate'&&relative!=='version.json'&&relative!=='dialogue-pack.js'){const hit=await c.match(e.request);if(hit)return hit}
+ try{const res=await fetch(e.request,{cache:root||install||relative==='version.json'||relative==='dialogue-pack.js'?'no-cache':'default'});if(res.ok){await c.put(e.request,res.clone());return res}if(!root&&!install&&relative!=='dialogue-pack.js')return res;}catch{}
  const hit=await c.match(e.request);if(hit)return hit;
+ if(relative==='dialogue-pack.js')return new Response('window.CABEZA_DIALOGUE_PACK={schema:1,entries:{}};', {headers:{'Content-Type':'text/javascript'}});
  if(root){const shell=await c.match('./index.html');if(shell)return shell}
  if(install)return new Response('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>Icon installation</title><h1>Installation page unavailable</h1><p>Reconnect to the internet and reload this page in Safari. Your workout data has not been changed.</p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
  return Response.error();

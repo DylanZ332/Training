@@ -1,33 +1,42 @@
-CABEZA'S GYM — V2.2.2
-Compact header spacing and borderless Home Screen icon artwork
+Cabeza’s Gym V3.0
+Review build
 
-Before updating, go to Settings > Data & Updates > Export Backup.
-Extract this ZIP. Upload ALL extracted files into the same published GitHub
-Pages folder as the existing app. Replace matching filenames, keep the same
-website address, and do not clear browser storage. No nested folders required.
+Before updating
+1. Export your backup in Settings > Data & Updates. Export any dialogue edits in Dialogue Studio separately.
+2. Extract this ZIP. Upload the contents to the same GitHub Pages folder, keeping index.html at the same level as before. If you published a custom dialogue-pack.js, keep your own copy in place of the blank one.
+3. Open the existing app while online, then close and reopen it. Check the bottom of Settings for 3.0. Keep existing website data.
 
-SETTINGS
-The archived December 22 V2.1.3/V2.2 settings screen is restored: five compact,
-individually expandable sections — Routine & Equipment, Appearance,
-Workout & Progress, Coach Cabeza, Data & Updates — and a separate locked
-Developer Mode row. Appearance retains color, text size, light/dark and
-equipment styles, with the new App icon and Flag color rows at the bottom.
-The toolbar uses the original compact clearance: the real device safe area plus 9px. No additional fixed minimum padding.
+Review on iPhone
+• Scroll a long workout with a tile open, then close the keyboard and scroll again. The bottom tabs should stay at the bottom and the top controls should clear the status bar.
+• Tap an exercise title to expand or collapse it. Check the upper-right ••• menu for Flag, Variants and management. Swipe left to skip, right to flag. Check Undo.
+• Change reps, add a set and complete the exercise. Check that a prior flag clears. A new reminder set during this workout stays for next time.
+• Drag a tile, finish, then start the same routine again. Manual ordering takes priority. Without a manual reorder, the exercises you complete follow completion order the next time. Skipped slots stay in place. Earlier workout history is unchanged.
+• Try both practice tours. The reps step now leads to Add set. Try Previous, tap Coach and verify your custom dialogue.
+• Check Settings, App icon, History, Progress and Arcade.
 
-ICONS
-All six colors and both poses retain the approved Cabeza pixel artwork.
-Every icon uses one flat, full-bleed background color. All borders and rims were removed. PNGs remain opaque squares so iOS applies its own Home Screen mask.
-The settings thumbnails and installation pages preview rounded corners.
-Select the icon and use Copy Safari link, paste it into Safari, then
-Share > Add to Home Screen. Existing icons might not update in place.
-Back up first, because separate installations may have separate local data.
+DIALOGUE STUDIO
+Settings > Developer Mode > Dialogue Studio (existing password).
+Dialogue entries grouped into Welcome & profile, Tutorial, three coaching
+styles, Quick tips, Ask Coach, Recovery & system, and Gym Duty.
+Search by situation, wording, or category. Each entry describes when it plays.
+Preview, edit, save, or restore original text. Add up to 24 alternatives per
+reaction pool or up to 8 extra explanation bubbles before a tutorial instruction.
+Existing tutorial button events, screen navigation, and highlighting are preserved.
+Normal UI labels, calculations, and new trigger logic are not editable here.
 
-WORKOUTS AND ARCADE
-Current workout flags, persistent order, permanent removal from routine,
-resume prompts, and six Gym Duty scenes remain unchanged. The original
-storage key (training-v1), workout history and backup format are unchanged.
+Edits save locally, separately from workout data and new-user preview data.
+Export backup (JSON) to keep your dialogue safe. Import JSON to restore it.
+To share edits with testers, Export for GitHub (.js) in Dialogue Studio.
+Upload the exported dialogue-pack.js to the app's existing GitHub Pages folder.
+Testers receive published dialogue on the next online app reload. Local edits
+override published content; Clear local edits returns to published wording.
+Keep your customized dialogue-pack.js when applying future app updates.
+The included pack is empty, using built-in defaults until you publish.
+The developer password is a casual access gate, not server-side authentication.
 
-Validation: automated simulated-DOM checks of settings, persistence,
-icon paths and assets, workout state and arcade logic passed. The new
-icon artwork was visually inspected. Physical iPhone layout and performance
-still require confirmation.
+WELCOME
+Restored the earlier three-message intro, including "Training is hard enough.
+Tracking it shouldn't be." Continue and Back navigate one bubble at a time.
+After profile setup, new users choose a complete or essentials tour directly.
+Use Reset Preview to test the genuine first-run flow without changing workouts.
+
