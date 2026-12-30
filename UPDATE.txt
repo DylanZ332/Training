@@ -1,4 +1,6 @@
-Cabeza’s Gym V3.6
+Cabeza’s Gym V3.7
+
+V3.7: Cleaner Coach dialogue controls, clipped-highlight and history alignment fixes, a distinct practice notice, subtle missing-history dashes, a side-by-side tour choice, the current Workout Split layout during the tour, and 10-second completion confetti. Workout data, workout mechanics and arcade content are unchanged.
 
 1. In Settings, export a data backup. Export Dialogue Studio edits separately.
 2. Extract the ZIP and upload its contents to the existing GitHub Pages folder. Keep index.html at the same path. If you published custom dialogue, retain your existing dialogue-pack.js instead of uploading the blank template.
