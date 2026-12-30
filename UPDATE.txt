@@ -1,4 +1,6 @@
-Cabeza’s Gym V3.7.2
+Cabeza’s Gym V3.8
+
+V3.8: Optional Tile Outlines under Appearance (default None), matching flag swipe colors, black + Set label, revised tutorial, saved completion sequence, clearer variants, calendar cleanup and refined 2B icon. Earlier sessions keep their stored order.
 
 V3.7.2: Fills the outer rim of icon 2B with solid black, retaining the original interior artwork. No other feature changes. iOS may cache existing Home Screen artwork; back up data before changing installations.
 
