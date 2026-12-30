@@ -1,11 +1,11 @@
-Cabeza’s Gym V3.5
+Cabeza’s Gym V3.6
 
 1. In Settings, export a data backup. Export Dialogue Studio edits separately.
 2. Extract the ZIP and upload its contents to the existing GitHub Pages folder. Keep index.html at the same path. If you published custom dialogue, retain your existing dialogue-pack.js instead of uploading the blank template.
 3. Open your existing app online and check the version at the bottom of Settings. Close and reopen it if needed. Keep your website data and existing installation.
 4. The new default icon is 2B. An existing iPhone shortcut may keep its previous artwork. Back up before trying a new installation, which may have separate storage.
 
-To remove a routine, swipe left on Workouts, tap Delete and confirm. Saved sessions stay in History. To correct a past workout, open it in History, tap an exercise tile and save changes. To backfill a session, select a date and tap + Add workout.
+To remove a routine, swipe left on Workouts, tap Delete and confirm. Saved sessions stay in History. To correct a past workout, open it in History, tap an exercise tile and save changes. To backfill a session, select a date and tap Add workout.
 
 Moving to another Home Screen installation
 Open the original app and use Settings > Data & Updates > Export Backup. Save the JSON file in Files. In the new app, finish initial setup if needed, then choose Settings > Data & Updates > Restore Backup and select the file. This replaces the destination data. Check the latest History entry and routine list before removing the old installation. Dialogue Studio edits require their own export and import.
