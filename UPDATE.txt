@@ -1,14 +1,8 @@
-Cabeza’s Gym V3.1
-Review build
+Cabeza’s Gym V3.2
 
-Before updating
-1. Export your backup in Settings > Data & Updates. Export any dialogue edits in Dialogue Studio separately.
-2. Extract this ZIP. Upload the contents to the same GitHub Pages folder, keeping index.html at the same level as before. If you published a custom dialogue-pack.js, keep your own copy in place of the blank one.
-3. Open the existing app while online, then close and reopen it. Check the bottom of Settings for 3.1. Keep existing website data.
+1. In Settings, export a data backup. Export Dialogue Studio edits separately.
+2. Extract the ZIP and upload its contents to the existing GitHub Pages folder. Keep index.html at the same path. If you published custom dialogue, retain your existing dialogue-pack.js instead of uploading the blank template.
+3. Open your existing app online and check the version at the bottom of Settings. Close and reopen it if needed. Keep your website data and existing installation.
+4. The new default icon is 2B. An existing iPhone shortcut may keep its previous artwork. Back up before trying a new installation, which may have separate storage.
 
-Review on iPhone
-• Resume a workout and check the spacing between all three choices.
-• Open a tile and check the padding below Complete exercise and Undo completion.
-• Hold a tile. The list should stay in place and retain its normal card sizes.
-• Drag past nearby tiles or near the edge to scroll. Release to save the order.
-• Check that sets, flags and completed exercises move with their cards.
+To remove a routine, swipe left on Workouts, tap Delete and confirm. Saved sessions stay in History. To correct a past workout, open it in History, choose Edit workout, expand an exercise and save changes.
