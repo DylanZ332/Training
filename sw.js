@@ -1,4 +1,4 @@
-const CACHE='training-v340';
+const CACHE='training-v350';
 const CORE=['./','./index.html'];
 const OPTIONAL=['./appicon-barbell-2a-512.png','./install-barbell-2b.html','./manifest-barbell-2b.json','./install-barbell-2a.html','./appicon-barbell-2b-192.png','./appicon-barbell-2b-512.png','./appicon-barbell-2a-192.png','./manifest-barbell-2a.json','./version.json','./dialogue-pack.js','./big-cabeza.png','./manifest.json','./icon.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);await Promise.allSettled(OPTIONAL.map(x=>c.add(x)));await self.skipWaiting()})()));
