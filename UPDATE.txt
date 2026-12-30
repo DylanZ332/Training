@@ -1,4 +1,4 @@
-Cabeza’s Gym V3.3
+Cabeza’s Gym V3.4
 
 1. In Settings, export a data backup. Export Dialogue Studio edits separately.
 2. Extract the ZIP and upload its contents to the existing GitHub Pages folder. Keep index.html at the same path. If you published custom dialogue, retain your existing dialogue-pack.js instead of uploading the blank template.
