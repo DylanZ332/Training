@@ -1,5 +1,8 @@
-Cabeza’s Gym V3.9
+Cabeza’s Gym V3.9.2
 
+V3.9.2 — Shared header row outside workouts, automatic green completion borders, tile outline coverage, Regular and Extreme Coach reactions and fixed 2B artwork.
+
+V3.9.1 restores bold exercise names while keeping previous workout details regular.
 V3.9: Fixed corner controls, Bottom Navigation colors, Green Outline on Completed Exercises, centered completion check, previous exercise data and variant labels. Keep your v3.8 ZIP and a pre-update backup. To roll back, publish the extracted v3.8 files at the same path.
 
 V3.8: Optional Tile Outlines under Appearance (default None), matching flag swipe colors, black + Set label, revised tutorial, saved completion sequence, clearer variants, calendar cleanup and refined 2B icon. Earlier sessions keep their stored order.
