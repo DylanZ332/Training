@@ -1,4 +1,8 @@
-Cabeza’s Gym V3.9.2
+Cabeza’s Gym V3.9.3
+
+Individual Exercise Library tile outlines. Removed manual increment inputs, Rep Goals and flag target weights. Equipment selectors remain available.
+
+Development backlog — Revisit Rep Goals later. Design per-set targets and test recommendations during live workouts, including assisted lifts and drop sets. Preserve any legacy goal data until migration.
 
 V3.9.2 — Shared header row outside workouts, automatic green completion borders, tile outline coverage, Regular and Extreme Coach reactions and fixed 2B artwork.
 
